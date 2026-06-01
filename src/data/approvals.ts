@@ -1,0 +1,86 @@
+import type { Approval } from '../types';
+
+const approvals: Approval[] = [
+  {
+    id: 'appr-001',
+    applicantId: 'emp-003',
+    type: 'leave',
+    currentApprover: '赵工',
+    status: 'pending',
+    submittedAt: '2026-05-29 09:00',
+  },
+  {
+    id: 'appr-002',
+    applicantId: 'emp-004',
+    type: 'expense',
+    currentApprover: '刘设计',
+    status: 'pending',
+    submittedAt: '2026-05-28 16:30',
+  },
+  {
+    id: 'appr-003',
+    applicantId: 'emp-001',
+    type: 'confirmation',
+    currentApprover: '李雪梅',
+    status: 'pending',
+    submittedAt: '2026-05-28 10:00',
+  },
+  {
+    id: 'appr-004',
+    applicantId: 'emp-008',
+    type: 'overtime',
+    currentApprover: '张丽华',
+    status: 'approved',
+    submittedAt: '2026-05-27 18:00',
+  },
+  {
+    id: 'appr-005',
+    applicantId: 'emp-010',
+    type: 'transfer',
+    currentApprover: '王建国',
+    status: 'pending',
+    submittedAt: '2026-05-27 14:00',
+  },
+  {
+    id: 'appr-006',
+    applicantId: 'emp-011',
+    type: 'resignation',
+    currentApprover: '李雪梅',
+    status: 'approved',
+    submittedAt: '2026-04-25 10:00',
+  },
+  {
+    id: 'appr-007',
+    applicantId: 'emp-007',
+    type: 'leave',
+    currentApprover: 'CEO',
+    status: 'approved',
+    submittedAt: '2026-05-20 09:00',
+  },
+  {
+    id: 'appr-008',
+    applicantId: 'emp-009',
+    type: 'expense',
+    currentApprover: '赵工',
+    status: 'rejected',
+    submittedAt: '2026-05-22 11:00',
+  },
+  {
+    id: 'appr-009',
+    applicantId: 'emp-014',
+    type: 'overtime',
+    currentApprover: '王建国',
+    status: 'pending',
+    submittedAt: '2026-05-29 19:30',
+  },
+  {
+    id: 'appr-010',
+    applicantId: 'emp-002',
+    type: 'confirmation',
+    currentApprover: '王建国',
+    status: 'pending',
+    submittedAt: '2026-05-29 10:00',
+  },
+];
+
+export default approvals;

@@ -1,0 +1,66 @@
+import type { Offer } from '../types';
+
+const offers: Offer[] = [
+  {
+    id: 'offer-001',
+    candidateId: 'cand-003',
+    jobId: 'job-002',
+    salary: 32,
+    approvalStatus: 'approved',
+    offerStatus: 'sent',
+    expectedOnboardDate: '2026-06-15',
+    createdAt: '2026-05-27',
+  },
+  {
+    id: 'offer-002',
+    candidateId: 'cand-017',
+    jobId: 'job-002',
+    salary: 28,
+    approvalStatus: 'pending',
+    offerStatus: 'draft',
+    expectedOnboardDate: '2026-06-20',
+    createdAt: '2026-05-29',
+  },
+  {
+    id: 'offer-003',
+    candidateId: 'cand-013',
+    jobId: 'job-001',
+    salary: 30,
+    approvalStatus: 'approved',
+    offerStatus: 'accepted',
+    expectedOnboardDate: '2026-05-20',
+    createdAt: '2026-05-10',
+  },
+  {
+    id: 'offer-004',
+    candidateId: 'cand-016',
+    jobId: 'job-008',
+    salary: 25,
+    approvalStatus: 'approved',
+    offerStatus: 'accepted',
+    expectedOnboardDate: '2026-04-15',
+    createdAt: '2026-04-01',
+  },
+  {
+    id: 'offer-005',
+    candidateId: 'cand-005',
+    jobId: 'job-002',
+    salary: 20,
+    approvalStatus: 'rejected',
+    offerStatus: 'cancelled',
+    expectedOnboardDate: '2026-06-10',
+    createdAt: '2026-05-20',
+  },
+  {
+    id: 'offer-006',
+    candidateId: 'cand-001',
+    jobId: 'job-001',
+    salary: 35,
+    approvalStatus: 'pending',
+    offerStatus: 'draft',
+    expectedOnboardDate: '2026-07-01',
+    createdAt: '2026-05-30',
+  },
+];
+
+export default offers;

@@ -1,0 +1,7 @@
+export { default as Navbar } from './Navbar'
+export { default as Hero } from './Hero'
+export { default as SolutionsOverview } from './SolutionsOverview'
+export { default as PainPoints } from './PainPoints'
+export { default as ProcessFlow } from './ProcessFlow'
+export { default as DemoEntry } from './DemoEntry'
+export { default as Footer } from './Footer'
